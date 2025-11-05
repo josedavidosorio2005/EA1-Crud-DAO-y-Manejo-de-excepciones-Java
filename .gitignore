@@ -1,0 +1,40 @@
+# Archivos compilados de Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Directorio de Maven (archivos compilados y temporales)
+target/
+
+# Base de datos local (cada usuario debe tener su propia copia)
+data/
+*.db
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Configuración de IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+nbproject/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
+
+# Maven Wrapper JAR (opcional, algunos prefieren incluirlo)
+# .mvn/wrapper/maven-wrapper.jar
